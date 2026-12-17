@@ -4,7 +4,7 @@
 
 # iPadn
 
-**在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App。**
+*在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App。*
 支持 iPhone、iPad、Apple TV 与 Mac 应用，包括历史版本与已下架应用。
 
 ✨ **本公开仓库归档留存于 v2.3.5 · v2.3.6 起新版本请通过 [爱发电](https://afdian.com/a/mengangs) 与 [`@ipadn_bot`](https://t.me/ipadn_bot) 获取 · 公告见 [官方 Telegram 频道](https://t.me/ipadn_official)**
